@@ -8,12 +8,12 @@
 
 ### 🚀 Featured Projects
 
-#### 🛡️ [Server Command Center (SCC)](https://github.com)
+#### 🛡️ [Server Command Center (SCC)](https://github.com/docisit/server-command-center)
 A standalone, local-first desktop control panel for managing **Ubuntu Server, CentOS, and RHEL** infrastructure with **zero server-side agents**.
 - **Built With:** Rust (Tauri v2), Next.js/React, Python diagnostic & RAG engine, and native SSH with OS Keychain vault encryption.
 - **Safety-First AI Co-Pilot:** Features a two-stage VRAM-safe local/hybrid AI pipeline, isolated LXC/namespace sandbox dry-runs, a 4-way confidence **Approve / Deny** feedback loop, and 60-second firewall/SSH dead-man rollback switches.
 
-#### 📡 [ITG Media Engine](https://github.com)
+#### 📡 [ITG Media Engine](https://github.com/docisit/itg-media-engine)
 A full-stack **WebRTC live media & broadcasting network platform** engineered for low-latency multicasting, sideline replay, and interactive creator rooms.
 - **Built With:** LiveKit, Next.js/React, Node.js, Django, PostgreSQL, and Redis.
 - **Core Capabilities:** Streamlined creator onboarding, age-gated access controls, rich user profiles, multi-platform live routing, and real-time room orchestration.
